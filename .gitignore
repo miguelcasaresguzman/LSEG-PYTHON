@@ -1,0 +1,47 @@
+# ── Secrets & credentials ─────────────────────────────────────────────────────
+.env
+
+# ── Generated output (regenerate by running the scripts) ──────────────────────
+output/historical_prices.csv
+output/fetch_log.csv
+output/piotroski_scores.csv
+output/piotroski_scores.xlsx
+output/screening_full.csv
+
+# ── Large sample data files ────────────────────────────────────────────────────
+EXAMPLE.csv
+
+# ── Python artifacts ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# ── IDE & OS ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Jupyter ────────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Temporary files ────────────────────────────────────────────────────────────
+.tmp/
+tmp/
+*.tmp

@@ -1,0 +1,21 @@
+{
+  "logs": {
+    "transports": {
+      "console": {
+        "disabled": false,
+        "level": "error"
+      },
+      "file": {
+        "disabled": true
+      }
+    }
+  },
+  "sessions": {
+    "default": "desktop.workspace",
+    "desktop": {
+      "workspace": {
+        "app-key": "INSERT KEY HERE (LA QUITE PARA QUE SE PUEDA USAR A FUTURO ALGUIEN MAS"
+      }
+    }
+  }
+}
